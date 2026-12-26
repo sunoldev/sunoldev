@@ -1,14 +1,16 @@
-<!-- Perfil de GitHub de SunolDev -->
+<!-- Perfil profesional de SunolDev -->
 <div align="center">
   <h1>Christian Suñol</h1>
-  <h3>Backend Developer · Inteligencia Artificial · Desarrollo de software</h3>
+  <h3>Software Developer · Backend · Web & Mobile · Applied AI</h3>
+  <p>Construyo productos digitales y sistemas a medida para resolver problemas reales de personas y negocios.</p>
   <p>
-    Creo productos digitales y sistemas a medida que convierten necesidades reales en soluciones útiles.
-  </p>
-  <p>
-    <a href="https://github.com/sunoldev">GitHub</a>
+    <a href="https://github.com/sunoldev/Sobre-Mi">Portafolio</a>
     ·
     <a href="https://www.instagram.com/sunoldev/">Instagram @sunoldev</a>
+    ·
+    <a href="https://wa.me/13466819764">WhatsApp</a>
+    ·
+    <a href="mailto:csunol73@icloud.com">Email</a>
   </p>
 </div>
 
@@ -16,9 +18,9 @@
 
 ## Sobre mí
 
-Soy desarrollador de software enfocado en backend, aplicaciones web y móviles e inteligencia artificial aplicada. Me interesa construir soluciones completas: entender el problema, diseñar la arquitectura, conectar los servicios y entregar herramientas que hagan más sencillo el trabajo de las personas y los negocios.
+Soy desarrollador de software enfocado en backend, aplicaciones web y móviles e inteligencia artificial aplicada. Trabajo desde la comprensión del problema hasta el diseño de la arquitectura, la integración de servicios y la entrega de productos útiles y mantenibles.
 
-Desarrollo proyectos bajo **SunolDev** y formo parte de **FourBox**, donde la tecnología se conecta con necesidades concretas de negocio.
+**SunolDev** es mi identidad profesional como desarrollador. **Four Box** es la empresa desde la que impulsamos productos y soluciones tecnológicas para negocios.
 
 ## Tecnologías
 
@@ -36,41 +38,50 @@ Desarrollo proyectos bajo **SunolDev** y formo parte de **FourBox**, donde la te
 ## Proyectos destacados
 
 ### [Blue Havana Real Estate](https://github.com/sunoldev/Blue-Havana-RE)
-Plataforma inmobiliaria para consultar propiedades y gestionar publicaciones desde un panel administrativo.
+Plataforma inmobiliaria full-stack para explorar propiedades y administrar publicaciones desde un panel de gestión.
 
 **Stack:** Angular · FastAPI · Supabase
 
-### [FlowStock — Control de inventario](https://github.com/sunoldev/Control-Inventario)
-Aplicación móvil para gestionar productos, entradas de mercancía, cierres diarios y reportes de ventas y ganancias. Diseñada para trabajar sin conexión mediante almacenamiento local.
+[![CI](https://github.com/sunoldev/Blue-Havana-RE/actions/workflows/ci.yml/badge.svg)](https://github.com/sunoldev/Blue-Havana-RE/actions/workflows/ci.yml)
+
+### [FlowStock](https://github.com/sunoldev/Control-Inventario)
+Aplicación móvil para inventario, entradas de mercancía, cierres diarios y reportes de ventas. Diseñada para trabajar sin conexión mediante almacenamiento local.
 
 **Stack:** Flutter · Dart · SQLite
 
+[![Android APK](https://github.com/sunoldev/Control-Inventario/actions/workflows/android-apk.yml/badge.svg)](https://github.com/sunoldev/Control-Inventario/actions/workflows/android-apk.yml)
+[![iOS quality and build](https://github.com/sunoldev/Control-Inventario/actions/workflows/ios-build.yml/badge.svg)](https://github.com/sunoldev/Control-Inventario/actions/workflows/ios-build.yml)
+
 ### [Barber Check-In](https://github.com/sunoldev/barberia)
-Sistema de registro de clientes para barberías. Permite identificar clientes nuevos y recurrentes, registrar visitas con o sin cita y gestionar el flujo de espera.
+Sistema de recepción para barberías que permite registrar clientes, identificar visitas nuevas o recurrentes y gestionar el flujo de atención.
 
 **Stack:** Angular · FastAPI · Supabase
 
-### [Sistema Inteligente de Recomendación de Cultivos](https://github.com/sunoldev/TC_IA_Agricultura)
-Proyecto académico de aprendizaje automático que combina modelos de clasificación, lógica difusa y un algoritmo genético para seleccionar características y generar recomendaciones con criterios de incertidumbre.
+[![CI](https://github.com/sunoldev/barberia/actions/workflows/ci.yml/badge.svg)](https://github.com/sunoldev/barberia/actions/workflows/ci.yml)
 
-**Stack:** Python · SVM · Random Forest · Lógica difusa · Algoritmos genéticos
+### [IA para agricultura](https://github.com/sunoldev/TC_IA_Agricultura)
+Proyecto académico de recomendación de cultivos que combina modelos de clasificación, lógica difusa y selección de características mediante algoritmos genéticos.
 
-### [Portafolio personal](https://github.com/sunoldev/Sobre-Mi)
-Sitio web personal para presentar mi perfil, servicios y proyectos profesionales.
+**Stack:** Python · SVM · Random Forest · Fuzzy Logic · Genetic Algorithms
+
+### [Portafolio profesional](https://github.com/sunoldev/Sobre-Mi)
+Sitio personal con información profesional, servicios y una selección de proyectos desarrollados.
 
 **Stack:** HTML · CSS · JavaScript
 
-## En qué me enfoco
+## Áreas de trabajo
 
 - Desarrollo de APIs y servicios backend.
 - Aplicaciones web y móviles orientadas a procesos reales.
-- Modelado de datos e integración de bases de datos.
+- Modelado de datos e integración de servicios.
 - Automatización e inteligencia artificial aplicada.
-- Diseño de soluciones mantenibles y fáciles de utilizar.
+- Arquitectura y evolución de productos digitales.
 
 ## Contacto
 
-¿Tienes una idea, un producto o un proceso que quieras mejorar? [Conectemos por Instagram](https://www.instagram.com/sunoldev/).
+- **Instagram:** [@sunoldev](https://www.instagram.com/sunoldev/)
+- **WhatsApp:** [+1 346 681 9764](https://wa.me/13466819764)
+- **Email:** [csunol73@icloud.com](mailto:csunol73@icloud.com)
 
 ---
 
